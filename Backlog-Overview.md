@@ -18,5 +18,5 @@ see guidelines on [User Registration](https://github.com/Ilya-Polyakov/ShelterCo
 This may get easier if we pull in a starter project that provides some user management out of the box.
 
 ## Shelter Interface
-- Allow individual shelters to provide bed data. 
-Mockup is in version control, and [here](http://embed.plnkr.co/TJn1DTzmAkKAa4BB8Rai/)
+Allow individual shelters to provide bed data. 
+Mockup is in version control and [here](http://embed.plnkr.co/TJn1DTzmAkKAa4BB8Rai/)
