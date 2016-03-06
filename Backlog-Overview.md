@@ -17,6 +17,6 @@ get, post, delete
 see guidelines on [User Registration](https://github.com/Ilya-Polyakov/ShelterConnect/wiki/User-Types,-User-Registration) page 
 This may get easier if we pull in a starter project that provides some user management out of the box.
 
-## Homeless Shelter SPA 
-- Allow individual shelters to provide data. 
+## Shelter Interface
+- Allow individual shelters to provide bed data. 
 Mockup is in version control, and [here](http://embed.plnkr.co/TJn1DTzmAkKAa4BB8Rai/)
