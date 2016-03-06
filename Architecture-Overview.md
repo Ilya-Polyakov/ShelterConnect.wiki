@@ -5,7 +5,7 @@ Table Data crud section ( not built yet )
 This is for administrators to manage any and all table data here as needed. They can register new organizations here.
 
 # /Shelter
-Shelter spa page ( started ).
+Shelter spa page ( starting ).
 This allows shelters to contribute bed data and manage reservations.
 
 # /  ( /Default )
