@@ -9,9 +9,7 @@ We used React, the Google Maps API and ___ for the UI portion of the application
 
 -------------------------------------------------------------------------------
 
-**## Local PostgreSQL Installation Instructions**
-
-This file is best viewed with Word Wrap turned on...
+**Local PostgreSQL Installation Instructions**
 
 -------------------------------------------------------------------------------
 
