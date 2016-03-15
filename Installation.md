@@ -38,7 +38,7 @@ At this point you have postgreSQL installed and running.
 
 To create the database the best way is to utilize the psql command line tool. Most installs will create a login of "postgres" or it might be your login for this machine.
 
-Start psql and see if you are connecting to the database. You will see a prompt that is typically database
+Start psql and see if you are connecting to the database. You will see a prompt that is typically a database like "postgres#" or it might be your login name.
 
 Once you are connected to the database with psql you will issue the following commands to create a database, connect to that database, create the tables, extensions and functions (aka stored procedures) and then populate them.
 
